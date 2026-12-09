@@ -1,0 +1,50 @@
+{
+  "k_sensitivity_am": {
+    "20": {
+      "Busiest stations": 0.451,
+      "Last 4 same weekdays": 0.876,
+      "Long-run average": 0.835
+    },
+    "50": {
+      "Busiest stations": 0.567,
+      "Last 4 same weekdays": 0.879,
+      "Long-run average": 0.833
+    },
+    "100": {
+      "Busiest stations": 0.594,
+      "Last 4 same weekdays": 0.89,
+      "Long-run average": 0.859
+    },
+    "200": {
+      "Busiest stations": 0.697,
+      "Last 4 same weekdays": 0.896,
+      "Long-run average": 0.873
+    }
+  },
+  "backtest_mean": {
+    "AM|Busiest stations": {
+      "captured": 0.567,
+      "hit_rate": 0.29
+    },
+    "AM|Last 4 same weekdays": {
+      "captured": 0.879,
+      "hit_rate": 0.674
+    },
+    "AM|Long-run average": {
+      "captured": 0.833,
+      "hit_rate": 0.618
+    },
+    "PM|Busiest stations": {
+      "captured": 0.465,
+      "hit_rate": 0.223
+    },
+    "PM|Last 4 same weekdays": {
+      "captured": 0.839,
+      "hit_rate": 0.615
+    },
+    "PM|Long-run average": {
+      "captured": 0.805,
+      "hit_rate": 0.579
+    }
+  }
+}

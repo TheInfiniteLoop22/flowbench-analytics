@@ -1,0 +1,15 @@
+# analysis, notebooks and app
+pandas>=2.2
+numpy>=2.0
+pyarrow>=16
+scikit-learn>=1.5      # only for a nearest-neighbour distance lookup in notebook 03
+matplotlib>=3.9
+streamlit>=1.40
+psycopg2-binary>=2.9   # read from the warehouse (src/build_table.py, notebook 00)
+python-dotenv>=1.0
+requests>=2.32         # weather download in the feasibility notebook only
+pytest>=8
+# to run the notebooks
+jupyter
+nbconvert
+ipykernel
